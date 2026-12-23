@@ -1,0 +1,1268 @@
+{
+  "destinations": [
+    {
+      "id": "goa",
+      "name": "Goa",
+      "state": "Goa",
+      "aliases": ["panaji", "panjim", "baga", "calangute", "palolem", "north goa", "south goa"],
+      "tagline": "Golden sunsets, coastal cafés, heritage lanes & ocean breeze",
+      "description": "India's favorite beach escape blends palm-lined Arabian Sea shores, colorful Portuguese architecture, lively night markets, water sports, and relaxing sunset cafés.",
+      "image": "https://images.unsplash.com/photo-1558894930-0e1f89b9f0ce?auto=format&fit=crop&w=1000&q=80",
+      "best_time": "November to February",
+      "ideal_days": 4,
+      "rating": 4.8,
+      "starting_price": 12500,
+      "categories": ["Relaxation", "Adventure", "Nature", "Shopping"],
+      "avg_daily_cost_per_person": 1800,
+      "transport_estimates": {
+        "Flight": 5200,
+        "Train": 1400,
+        "Bus": 1100,
+        "Car": 2200
+      },
+      "best_places": [
+        "Palolem & Agonda Beaches",
+        "Fontainhas Latin Quarter, Panaji",
+        "Fort Aguada Lighthouse",
+        "Dudhsagar Waterfalls",
+        "Anjuna Flea Market"
+      ],
+      "attractions": [
+        {
+          "name": "Fort Aguada & Sinquerim Overlook",
+          "category": "Historical",
+          "description": "17th-century Portuguese sea fort overlooking the sparkling Arabian Sea and lighthouse.",
+          "entry_fee": 0,
+          "duration": "2 hrs",
+          "time_slot": "morning",
+          "area": "North Goa"
+        },
+        {
+          "name": "Fontainhas Heritage Walk",
+          "category": "Historical",
+          "description": "Wander pastel-painted Indo-Portuguese lanes, vintage bakeries, and quiet art galleries.",
+          "entry_fee": 0,
+          "duration": "2 hrs",
+          "time_slot": "morning",
+          "area": "Panaji"
+        },
+        {
+          "name": "Baga & Calangute Water Sports",
+          "category": "Adventure",
+          "description": "Try parasailing, jet-skiing, and banana-boat rides along Goa's lively northern shore.",
+          "entry_fee": 950,
+          "duration": "3 hrs",
+          "time_slot": "morning",
+          "area": "North Goa"
+        },
+        {
+          "name": "Palolem Beach & Kayaking Cove",
+          "category": "Relaxation",
+          "description": "Unwind on a crescent-shaped bay with calm turquoise waters and peaceful palm hammocks.",
+          "entry_fee": 250,
+          "duration": "3 hrs",
+          "time_slot": "afternoon",
+          "area": "South Goa"
+        },
+        {
+          "name": "Dudhsagar Falls Day Excursion",
+          "category": "Nature",
+          "description": "Dramatic four-tiered waterfall nestled inside lush Bhagwan Mahaveer Wildlife Sanctuary.",
+          "entry_fee": 600,
+          "duration": "4 hrs",
+          "time_slot": "afternoon",
+          "area": "Mollem"
+        },
+        {
+          "name": "Basilica of Bom Jesus",
+          "category": "Spiritual",
+          "description": "UNESCO World Heritage baroque church admired for its serene courtyards and history.",
+          "entry_fee": 0,
+          "duration": "1.5 hrs",
+          "time_slot": "afternoon",
+          "area": "Old Goa"
+        },
+        {
+          "name": "Anjuna Flea & Night Market",
+          "category": "Shopping",
+          "description": "Browse handcrafted jewellery, beachwear, spices, and live acoustic music stalls.",
+          "entry_fee": 0,
+          "duration": "2.5 hrs",
+          "time_slot": "evening",
+          "area": "Anjuna"
+        },
+        {
+          "name": "Chapora Sunset Point & Café Trail",
+          "category": "Relaxation",
+          "description": "Watch lavender-gold sunsets over Vagator Beach from the iconic clifftop fort.",
+          "entry_fee": 0,
+          "duration": "2 hrs",
+          "time_slot": "evening",
+          "area": "Vagator"
+        },
+        {
+          "name": "Mandovi River Sunset Cruise",
+          "category": "Relaxation",
+          "description": "Scenic evening boat cruise with Goan folk music and illuminated Panaji riverfront views.",
+          "entry_fee": 500,
+          "duration": "1.5 hrs",
+          "time_slot": "evening",
+          "area": "Panaji"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Palm Breeze Hostel & Suites",
+          "tier": "Budget",
+          "price_per_night": 1650,
+          "rating": 4.3,
+          "area": "Calangute",
+          "amenities": ["Free Wi-Fi", "Breakfast", "AC Rooms", "Scooter Rental"],
+          "description": "Bright, clean beachside rooms just a short stroll from cafés and shoreline."
+        },
+        {
+          "name": "Azure Cove Boutique Resort",
+          "tier": "Mid-Range",
+          "price_per_night": 4100,
+          "rating": 4.7,
+          "area": "Benaulim, South Goa",
+          "amenities": ["Swimming Pool", "Free Breakfast", "Wi-Fi", "Beach Access"],
+          "description": "Relaxed coastal resort with airy balconies, shaded garden pool, and warm service."
+        },
+        {
+          "name": "Taj Waves Horizon Sanctuary",
+          "tier": "Luxury",
+          "price_per_night": 9600,
+          "rating": 4.9,
+          "area": "Sinquerim Cliff",
+          "amenities": ["Infinity Pool", "Private Beach", "Ayurveda Spa", "Ocean Dining"],
+          "description": "Panoramic sea-view retreat blending refined Goan design with five-star comfort."
+        }
+      ],
+      "local_food": [
+        {
+          "name": "Goan Fish Curry & Steamed Rice",
+          "type": "Seafood",
+          "description": "Tangy coconut-kokum coastal curry served with fresh kingfish and warm rice.",
+          "price_range": "₹320 – ₹550",
+          "where_to_try": "Ritz Classic or Panaji shacks"
+        },
+        {
+          "name": "Bebinca Layered Dessert",
+          "type": "Dessert",
+          "description": "Traditional slow-baked coconut milk pudding rich with nutmeg and ghee.",
+          "price_range": "₹160 – ₹280",
+          "where_to_try": "Confeitaria 31 de Janeiro"
+        },
+        {
+          "name": "Poi Bread & Mushroom Xacuti",
+          "type": "Vegetarian",
+          "description": "Soft local Goan pocket bread paired with aromatic roasted-spice coconut gravy.",
+          "price_range": "₹240 – ₹380",
+          "where_to_try": "Fontainhas Cafés"
+        },
+        {
+          "name": "Prawn Balchão & Ros Omelette",
+          "type": "Street Food",
+          "description": "Beloved evening comfort plates found across lively coastal stalls and kiosks.",
+          "price_range": "₹140 – ₹320",
+          "where_to_try": "Miramar & Anjuna evening stalls"
+        }
+      ],
+      "packing_tips": [
+        "Breathable cotton outfits, swimwear, and flip-flops.",
+        "SPF 50 sunscreen, sunglasses, and a light sun hat.",
+        "Light evening jacket for coastal breezes or scooter rides.",
+        "Carry a small amount of cash for local markets and shacks."
+      ]
+    },
+    {
+      "id": "jaipur",
+      "name": "Jaipur",
+      "state": "Rajasthan",
+      "aliases": ["pink city", "amber", "amer", "hawa mahal", "rajasthan"],
+      "tagline": "Royal sandstone forts, pastel palaces & vibrant bazaars",
+      "description": "Known as the Pink City, Jaipur captivates travellers with hilltop forts, intricate lattice palaces, colorful gemstone markets, and rich Rajasthani hospitality.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Hawa_Mahal_Jaipur.jpg",
+      "best_time": "October to March",
+      "ideal_days": 3,
+      "rating": 4.8,
+      "starting_price": 9800,
+      "categories": ["Historical", "Shopping", "Spiritual", "Relaxation"],
+      "avg_daily_cost_per_person": 1500,
+      "transport_estimates": {
+        "Flight": 4600,
+        "Train": 1150,
+        "Bus": 850,
+        "Car": 1900
+      },
+      "best_places": [
+        "Hawa Mahal (Palace of Winds)",
+        "Amber Fort & Maota Lake",
+        "City Palace & Jantar Mantar",
+        "Nahargarh Fort Sunset Terrace",
+        "Johari & Bapu Bazaar"
+      ],
+      "attractions": [
+        {
+          "name": "Amber Fort & Sheesh Mahal",
+          "category": "Historical",
+          "description": "Grand hilltop Rajput fortress famed for its glittering mirror palace and courtyard views.",
+          "entry_fee": 200,
+          "duration": "3 hrs",
+          "time_slot": "morning",
+          "area": "Amer"
+        },
+        {
+          "name": "Hawa Mahal Morning Photo Walk",
+          "category": "Historical",
+          "description": "Admire the iconic five-story pink sandstone facade with 953 delicately carved windows.",
+          "entry_fee": 50,
+          "duration": "1.5 hrs",
+          "time_slot": "morning",
+          "area": "Old City"
+        },
+        {
+          "name": "City Palace & Jantar Mantar",
+          "category": "Historical",
+          "description": "Explore royal textile museums and the world's largest stone astronomical sundial.",
+          "entry_fee": 350,
+          "duration": "3 hrs",
+          "time_slot": "afternoon",
+          "area": "Old City"
+        },
+        {
+          "name": "Birla Mandir Marble Temple",
+          "category": "Spiritual",
+          "description": "Peaceful white marble sanctuary set at the base of Moti Dungri Hill.",
+          "entry_fee": 0,
+          "duration": "1.5 hrs",
+          "time_slot": "afternoon",
+          "area": "Tilak Nagar"
+        },
+        {
+          "name": "Patrika Gate & Jawahar Circle Gardens",
+          "category": "Nature",
+          "description": "Hand-painted royal archway opening onto serene landscaped park walkways.",
+          "entry_fee": 0,
+          "duration": "1.5 hrs",
+          "time_slot": "afternoon",
+          "area": "Malviya Nagar"
+        },
+        {
+          "name": "Johari & Bapu Bazaar Shopping",
+          "category": "Shopping",
+          "description": "Hunt for block-printed fabrics, jutti footwear, blue pottery, and silver jewellery.",
+          "entry_fee": 0,
+          "duration": "2.5 hrs",
+          "time_slot": "evening",
+          "area": "Bapu Bazaar"
+        },
+        {
+          "name": "Nahargarh Fort Sunset View",
+          "category": "Relaxation",
+          "description": "Unforgettable panoramic twilight views stretching across the sparkling Pink City.",
+          "entry_fee": 50,
+          "duration": "2 hrs",
+          "time_slot": "evening",
+          "area": "Aravalli Ridge"
+        },
+        {
+          "name": "Hot Air Balloon Sunrise Ride",
+          "category": "Adventure",
+          "description": "Float gently above Amber Fort and surrounding hills during calm golden dawn.",
+          "entry_fee": 1400,
+          "duration": "2 hrs",
+          "time_slot": "morning",
+          "area": "Amer Valley"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Saffron Courtyard Haveli",
+          "tier": "Budget",
+          "price_per_night": 1500,
+          "rating": 4.4,
+          "area": "Bani Park",
+          "amenities": ["Free Wi-Fi", "Rooftop Café", "AC Rooms", "Travel Desk"],
+          "description": "Charming family-run heritage guesthouse with sunlit courtyard terraces."
+        },
+        {
+          "name": "Royal Indigo Heritage Inn",
+          "tier": "Mid-Range",
+          "price_per_night": 3600,
+          "rating": 4.7,
+          "area": "C-Scheme",
+          "amenities": ["Pool", "Breakfast Included", "Wi-Fi", "Heritage Decor"],
+          "description": "Stylish boutique stay combining Rajput arches with modern comfort."
+        },
+        {
+          "name": "Palace Serenity Resort Jaipur",
+          "tier": "Luxury",
+          "price_per_night": 8800,
+          "rating": 4.9,
+          "area": "Civil Lines",
+          "amenities": ["Courtyard Pool", "Royal Spa", "Fine Dining", "Butler Service"],
+          "description": "Regal mansion surrounded by manicured gardens and serene marble colonnades."
+        }
+      ],
+      "local_food": [
+        {
+          "name": "Dal Baati Churma",
+          "type": "Vegetarian",
+          "description": "Signature baked wheat dumplings soaked in ghee with spiced lentils and sweet churma.",
+          "price_range": "₹280 – ₹450",
+          "where_to_try": "Chokhi Dhani or Rawat Kitchen"
+        },
+        {
+          "name": "Pyaaz Kachori & Masala Chai",
+          "type": "Street Food",
+          "description": "Flaky golden pastry stuffed with spiced onions — Jaipur's beloved morning bite.",
+          "price_range": "₹50 – ₹110",
+          "where_to_try": "Rawat Misthan Bhandar"
+        },
+        {
+          "name": "Ghewar with Malai",
+          "type": "Dessert",
+          "description": "Crisp honeycomb sweet drenched in saffron syrup and topped with clotted cream.",
+          "price_range": "₹160 – ₹280",
+          "where_to_try": "LMB, Johari Bazaar"
+        },
+        {
+          "name": "Kulhad Lassi",
+          "type": "Beverage",
+          "description": "Thick, chilled sweet yogurt served in earthy clay cups.",
+          "price_range": "₹50 – ₹90",
+          "where_to_try": "MI Road Lassi Wala"
+        }
+      ],
+      "packing_tips": [
+        "Comfortable walking shoes for fort ramps and stone courtyards.",
+        "Modest lightweight attire when visiting temples and heritage sites.",
+        "Sunglasses, scarf, and refillable water bottle for sunny afternoons.",
+        "Extra tote bag for block-print textiles and bazaar finds."
+      ]
+    },
+    {
+      "id": "manali",
+      "name": "Manali",
+      "state": "Himachal Pradesh",
+      "aliases": ["himachal", "solang", "rohtang", "kullu", "old manali", "kasol"],
+      "tagline": "Snow-dusted Himalayan peaks, cedar forests & alpine streams",
+      "description": "Nestled in the Kullu Valley, Manali pairs thrilling mountain adventures like paragliding and skiing with cozy hillside cafés, pine trails, and sparkling rivers.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Snow_mountains_and_blue_sky%2C_Manali%2C_Himachal_Pradesh%2C_India_%282013%29.jpg",
+      "best_time": "October to June",
+      "ideal_days": 4,
+      "rating": 4.9,
+      "starting_price": 11500,
+      "categories": ["Adventure", "Nature", "Relaxation", "Spiritual"],
+      "avg_daily_cost_per_person": 1700,
+      "transport_estimates": {
+        "Flight": 6200,
+        "Train": 1600,
+        "Bus": 1200,
+        "Car": 2600
+      },
+      "best_places": [
+        "Solang Valley Adventure Park",
+        "Atal Tunnel & Sissu Waterfall",
+        "Hadimba Devi Cedar Forest Temple",
+        "Old Manali Riverside Cafés",
+        "Jogini Falls Trek"
+      ],
+      "attractions": [
+        {
+          "name": "Solang Valley Ropeway & Paragliding",
+          "category": "Adventure",
+          "description": "Ride the cable car above alpine meadows or soar over snowy valleys on tandem flights.",
+          "entry_fee": 900,
+          "duration": "3.5 hrs",
+          "time_slot": "morning",
+          "area": "Solang Valley"
+        },
+        {
+          "name": "Hadimba Devi Temple & Van Vihar",
+          "category": "Spiritual",
+          "description": "Unique pagoda-style wooden temple framed by towering deodar cedar trees.",
+          "entry_fee": 50,
+          "duration": "2 hrs",
+          "time_slot": "morning",
+          "area": "Manali Town"
+        },
+        {
+          "name": "Jogini Waterfall Forest Hike",
+          "category": "Nature",
+          "description": "Scenic mountain trail past apple orchards leading to a refreshing cascading waterfall.",
+          "entry_fee": 0,
+          "duration": "3 hrs",
+          "time_slot": "morning",
+          "area": "Vashisht"
+        },
+        {
+          "name": "Atal Tunnel & Sissu Village Drive",
+          "category": "Nature",
+          "description": "Cross the iconic Himalayan tunnel into dramatic Lahaul Valley glaciers and streams.",
+          "entry_fee": 400,
+          "duration": "4 hrs",
+          "time_slot": "afternoon",
+          "area": "Lahaul Valley"
+        },
+        {
+          "name": "Old Manali Café & Art Walk",
+          "category": "Relaxation",
+          "description": "Sip hot chocolate beside the Beas River with acoustic guitar and mountain views.",
+          "entry_fee": 0,
+          "duration": "2.5 hrs",
+          "time_slot": "afternoon",
+          "area": "Old Manali"
+        },
+        {
+          "name": "Mall Road & Tibetan Market",
+          "category": "Shopping",
+          "description": "Pick up hand-knitted Kullu shawls, woollen caps, singing bowls, and pine souvenirs.",
+          "entry_fee": 0,
+          "duration": "2 hrs",
+          "time_slot": "evening",
+          "area": "Mall Road"
+        },
+        {
+          "name": "Vashisht Hot Springs Evening Soak",
+          "category": "Relaxation",
+          "description": "Unwind after chilly treks at natural geothermal stone springs beside ancient shrines.",
+          "entry_fee": 0,
+          "duration": "1.5 hrs",
+          "time_slot": "evening",
+          "area": "Vashisht"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Pinecrest Mountain Lodge",
+          "tier": "Budget",
+          "price_per_night": 1600,
+          "rating": 4.4,
+          "area": "Old Manali",
+          "amenities": ["Mountain View", "Free Wi-Fi", "Heater", "Café"],
+          "description": "Cozy timber-framed rooms with sunny valley balconies near popular cafés."
+        },
+        {
+          "name": "Snowdrift Valley Retreat",
+          "tier": "Mid-Range",
+          "price_per_night": 3900,
+          "rating": 4.8,
+          "area": "Log Huts Area",
+          "amenities": ["Breakfast & Dinner", "Bonfire", "Wi-Fi", "Valley Balcony"],
+          "description": "Warm Himalayan boutique hotel surrounded by apple orchards and pine groves."
+        },
+        {
+          "name": "Alpine Cloud Spa Resort",
+          "tier": "Luxury",
+          "price_per_night": 8900,
+          "rating": 4.9,
+          "area": "Naggar Road",
+          "amenities": ["Heated Pool", "Spa & Sauna", "Panoramic Terrace", "Fine Dining"],
+          "description": "Glass-walled luxury suites overlooking crisp snow peaks and glacial valleys."
+        }
+      ],
+      "local_food": [
+        {
+          "name": "Himachali Siddu with Ghee",
+          "type": "Vegetarian",
+          "description": "Warm steamed wheat bun stuffed with spiced walnuts, served with molten ghee.",
+          "price_range": "₹120 – ₹220",
+          "where_to_try": "Old Manali Heritage Kitchens"
+        },
+        {
+          "name": "River Trout & Herb Platter",
+          "type": "Seafood",
+          "description": "Fresh pan-seared Himalayan trout seasoned with mountain lemon and garlic.",
+          "price_range": "₹380 – ₹620",
+          "where_to_try": "Johnson's Café"
+        },
+        {
+          "name": "Steaming Tibetan Thukpa & Momos",
+          "type": "Street Food",
+          "description": "Comforting vegetable noodle broth perfect for crisp mountain evenings.",
+          "price_range": "₹140 – ₹260",
+          "where_to_try": "Tibetan Market Lane"
+        },
+        {
+          "name": "Hot Spiced Apple Cider",
+          "type": "Beverage",
+          "description": "Fragrant warm drink crafted from fresh Kullu orchard apples and cinnamon.",
+          "price_range": "₹110 – ₹190",
+          "where_to_try": "Riverside Bakery Cafés"
+        }
+      ],
+      "packing_tips": [
+        "Warm layered jackets, thermals, gloves, and woollen socks.",
+        "Good-grip trekking shoes for forest trails and snowy slopes.",
+        "Lip balm, moisturizer, and sunglasses for mountain UV rays.",
+        "Power bank — cold weather drains phone batteries faster."
+      ]
+    },
+    {
+      "id": "kerala",
+      "name": "Kerala Backwaters",
+      "state": "Kerala",
+      "aliases": ["alleppey", "alappuzha", "munnar", "kochi", "cochin", "kumarakom", "kerala"],
+      "tagline": "Emerald lagoons, houseboat cruises & spice-scented hills",
+      "description": "Often called God's Own Country, Kerala soothes travellers with tranquil palm-fringed backwaters, traditional kettuvallam houseboats, misty tea estates, and Ayurvedic wellness.",
+      "image": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=1000&q=80",
+      "best_time": "September to March",
+      "ideal_days": 4,
+      "rating": 4.9,
+      "starting_price": 13500,
+      "categories": ["Nature", "Relaxation", "Spiritual", "Adventure"],
+      "avg_daily_cost_per_person": 1900,
+      "transport_estimates": {
+        "Flight": 5800,
+        "Train": 1650,
+        "Bus": 1250,
+        "Car": 2400
+      },
+      "best_places": [
+        "Alleppey Houseboat Lagoon Cruise",
+        "Marari Quiet Palm Beach",
+        "Vembanad Lake Sunset Point",
+        "Fort Kochi Chinese Fishing Nets",
+        "Pathiramanal Bird Island"
+      ],
+      "attractions": [
+        {
+          "name": "Alleppey Backwater Houseboat Cruise",
+          "category": "Relaxation",
+          "description": "Drift gently past emerald paddy fields, coconut groves, and quiet lakeside villages.",
+          "entry_fee": 1200,
+          "duration": "4 hrs",
+          "time_slot": "morning",
+          "area": "Alappuzha"
+        },
+        {
+          "name": "Pathiramanal Island Shikara Ride",
+          "category": "Nature",
+          "description": "Glide through narrow canals into a lush sanctuary for migratory tropical birds.",
+          "entry_fee": 400,
+          "duration": "2.5 hrs",
+          "time_slot": "morning",
+          "area": "Vembanad Lake"
+        },
+        {
+          "name": "Ayurvedic Herbal Spa & Wellness",
+          "category": "Relaxation",
+          "description": "Rejuvenate with traditional Abhyanga massage using warm coconut and herbal oils.",
+          "entry_fee": 1100,
+          "duration": "2 hrs",
+          "time_slot": "afternoon",
+          "area": "Kumarakom"
+        },
+        {
+          "name": "Spice Garden & Coir Village Tour",
+          "category": "Historical",
+          "description": "Discover cardamom, vanilla, and traditional coconut-fiber weaving techniques.",
+          "entry_fee": 200,
+          "duration": "2 hrs",
+          "time_slot": "afternoon",
+          "area": "Alappuzha"
+        },
+        {
+          "name": "Kayaking Through Palm Canals",
+          "category": "Adventure",
+          "description": "Paddle peacefully through hidden village waterways unreachable by larger boats.",
+          "entry_fee": 700,
+          "duration": "2.5 hrs",
+          "time_slot": "morning",
+          "area": "Punnamada"
+        },
+        {
+          "name": "Marari Beach Sunset Stroll",
+          "category": "Nature",
+          "description": "Golden powdery sand framed by swaying palms and gentle evening sea waves.",
+          "entry_fee": 0,
+          "duration": "2 hrs",
+          "time_slot": "evening",
+          "area": "Mararikulam"
+        },
+        {
+          "name": "Kathakali Performance & Spice Market",
+          "category": "Shopping",
+          "description": "Witness colorful classical dance storytelling and shop fresh Kerala spices and tea.",
+          "entry_fee": 350,
+          "duration": "2 hrs",
+          "time_slot": "evening",
+          "area": "Town Center"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Coconut Lagoon Homestay",
+          "tier": "Budget",
+          "price_per_night": 1750,
+          "rating": 4.5,
+          "area": "Punnamada",
+          "amenities": ["Canal View", "Home Breakfast", "Wi-Fi", "AC Rooms"],
+          "description": "Warm riverside homestay offering authentic home-cooked Malabar breakfasts."
+        },
+        {
+          "name": "Emerald Tide Backwater Resort",
+          "tier": "Mid-Range",
+          "price_per_night": 4400,
+          "rating": 4.8,
+          "area": "Alappuzha Lake",
+          "amenities": ["Lagoon Pool", "Breakfast", "Kayaks", "Ayurveda Corner"],
+          "description": "Airy waterfront cottages framed by swaying palms and tranquil water reflections."
+        },
+        {
+          "name": "Serenity Houseboat & Villa Retreat",
+          "tier": "Luxury",
+          "price_per_night": 9900,
+          "rating": 4.9,
+          "area": "Kumarakom",
+          "amenities": ["Infinity Pool", "Private Boat", "Luxury Spa", "Chef Meals"],
+          "description": "Signature lakeside sanctuary offering unmatched privacy and timeless Kerala elegance."
+        }
+      ],
+      "local_food": [
+        {
+          "name": "Appam with Vegetable / Coconut Stew",
+          "type": "Vegetarian",
+          "description": "Lacy fermented rice hoppers paired with creamy cardamom-scented coconut stew.",
+          "price_range": "₹180 – ₹320",
+          "where_to_try": "Local Backwater Kitchens"
+        },
+        {
+          "name": "Kerala Sadya on Banana Leaf",
+          "type": "Vegetarian",
+          "description": "Celebratory feast featuring 18+ regional dishes, avial, sambar, and sweet payasam.",
+          "price_range": "₹280 – ₹450",
+          "where_to_try": "Traditional Town Eateries"
+        },
+        {
+          "name": "Karimeen Pollichathu",
+          "type": "Seafood",
+          "description": "Pearl-spot fish marinated in coastal spices and slow-roasted inside a banana leaf.",
+          "price_range": "₹420 – ₹680",
+          "where_to_try": "Houseboat Kitchens & Lakeside Shacks"
+        },
+        {
+          "name": "Palada Payasam",
+          "type": "Dessert",
+          "description": "Velvety rose-pink rice-flake pudding simmered slowly in sweetened milk.",
+          "price_range": "₹110 – ₹180",
+          "where_to_try": "Alappuzha Sweets & Resorts"
+        }
+      ],
+      "packing_tips": [
+        "Light linen or cotton clothes suited for warm tropical humidity.",
+        "Mosquito repellent and compact umbrella for passing showers.",
+        "Slip-on sandals for boats, beaches, and temple courtyards.",
+        "Dry pouch for keeping phones safe during kayak or boat rides."
+      ]
+    },
+    {
+      "id": "varanasi",
+      "name": "Varanasi",
+      "state": "Uttar Pradesh",
+      "aliases": ["kashi", "banaras", "benares", "ganga", "ganges", "sarnath"],
+      "tagline": "Timeless sunrise boat rides, sacred ghats & living heritage",
+      "description": "One of the world's oldest living cities, Varanasi welcomes visitors with glowing sunrise rituals on the Ganges, serene Buddhist Sarnath stupas, silk-weaving lanes, and soulful evening aarti.",
+      "image": "https://images.unsplash.com/photo-1561359313-0639aad49ca6?auto=format&fit=crop&w=1000&q=80",
+      "best_time": "October to March",
+      "ideal_days": 3,
+      "rating": 4.7,
+      "starting_price": 8600,
+      "categories": ["Spiritual", "Historical", "Shopping", "Relaxation"],
+      "avg_daily_cost_per_person": 1250,
+      "transport_estimates": {
+        "Flight": 4500,
+        "Train": 1100,
+        "Bus": 800,
+        "Car": 1950
+      },
+      "best_places": [
+        "Dashashwamedh Ghat Evening Aarti",
+        "Assi Ghat Sunrise Boat Ride",
+        "Kashi Vishwanath Corridor",
+        "Sarnath Dhamek Stupa & Museum",
+        "Banarasi Silk Weaver Lanes"
+      ],
+      "attractions": [
+        {
+          "name": "Sunrise Rowboat Ride on the Ganges",
+          "category": "Spiritual",
+          "description": "Glide past glowing golden stone ghats as the city wakes to morning bells and chants.",
+          "entry_fee": 350,
+          "duration": "2 hrs",
+          "time_slot": "morning",
+          "area": "Assi to Dashashwamedh"
+        },
+        {
+          "name": "Kashi Vishwanath Temple Corridor",
+          "category": "Spiritual",
+          "description": "Experience the beautifully restored riverfront temple precinct and peaceful plazas.",
+          "entry_fee": 0,
+          "duration": "2 hrs",
+          "time_slot": "morning",
+          "area": "Vishwanath Gali"
+        },
+        {
+          "name": "Sarnath Stupa & Archaeological Park",
+          "category": "Historical",
+          "description": "Tranquil garden complex where Buddha delivered his first sermon centuries ago.",
+          "entry_fee": 50,
+          "duration": "3 hrs",
+          "time_slot": "afternoon",
+          "area": "Sarnath"
+        },
+        {
+          "name": "Banaras Hindu University & Bharat Kala Bhavan",
+          "category": "Historical",
+          "description": "Tree-lined heritage campus housing rare miniature paintings and serene temples.",
+          "entry_fee": 30,
+          "duration": "2 hrs",
+          "time_slot": "afternoon",
+          "area": "Lanka"
+        },
+        {
+          "name": "Ganga Aarti Ceremony at Dashashwamedh",
+          "category": "Spiritual",
+          "description": "Mesmerizing synchronized lamp ceremony accompanied by conch shells and hymns.",
+          "entry_fee": 0,
+          "duration": "1.5 hrs",
+          "time_slot": "evening",
+          "area": "Dashashwamedh Ghat"
+        },
+        {
+          "name": "Thatheri & Godowlia Silk Bazaar",
+          "category": "Shopping",
+          "description": "Discover authentic handwoven Banarasi silk scarves, brassware, and wooden toys.",
+          "entry_fee": 0,
+          "duration": "2 hrs",
+          "time_slot": "evening",
+          "area": "Godowlia"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Ghatside Serenity Guesthouse",
+          "tier": "Budget",
+          "price_per_night": 1350,
+          "rating": 4.4,
+          "area": "Assi Ghat",
+          "amenities": ["Terrace View", "Free Wi-Fi", "Breakfast", "Yoga Corner"],
+          "description": "Peaceful budget stay with rooftop sunrise views steps from morning boats."
+        },
+        {
+          "name": "Kashi Blue Heritage Stay",
+          "tier": "Mid-Range",
+          "price_per_night": 3400,
+          "rating": 4.7,
+          "area": "Shivala Ghat",
+          "amenities": ["River Terrace", "Breakfast", "Wi-Fi", "AC Suites"],
+          "description": "Tastefully restored riverside townhouse blending calm interiors and warm hospitality."
+        },
+        {
+          "name": "Riverlight Palace Hotel",
+          "tier": "Luxury",
+          "price_per_night": 8400,
+          "rating": 4.9,
+          "area": "Nadesar / Riverfront",
+          "amenities": ["Heritage Spa", "Courtyard Pool", "Classical Music", "Concierge"],
+          "description": "Serene sanctuary offering private boat transfers and curated cultural walks."
+        }
+      ],
+      "local_food": [
+        {
+          "name": "Kachori Sabzi & Hot Jalebi",
+          "type": "Vegetarian",
+          "description": "Iconic Banarasi morning breakfast served piping hot in leafy bowls.",
+          "price_range": "₹60 – ₹120",
+          "where_to_try": "Ram Bhandar, Thatheri Bazaar"
+        },
+        {
+          "name": "Malaiyyo Saffron Milk Foam",
+          "type": "Dessert",
+          "description": "Airy winter-morning delicacy topped with pistachios, cardamom, and silver leaf.",
+          "price_range": "₹60 – ₹100",
+          "where_to_try": "Chowk Morning Stalls"
+        },
+        {
+          "name": "Banarasi Tamatar Chaat",
+          "type": "Street Food",
+          "description": "Warm tangy tomato chaat topped with crisp namkeen and toasted cumin.",
+          "price_range": "₹50 – ₹90",
+          "where_to_try": "Kashi Chat Bhandar"
+        },
+        {
+          "name": "Blue Lassi & Kulhad Chai",
+          "type": "Beverage",
+          "description": "Creamy fruit-topped yogurt lassi enjoyed after wandering the old lanes.",
+          "price_range": "₹70 – ₹140",
+          "where_to_try": "Kachori Gali"
+        }
+      ],
+      "packing_tips": [
+        "Modest comfortable clothing covering shoulders and knees.",
+        "Easy slip-on footwear for frequent temple visits.",
+        "Light shawl or scarf for cool dawn boat rides.",
+        "Small cross-body bag for navigating narrow bustling alleys."
+      ]
+    },
+    {
+      "id": "udaipur",
+      "name": "Udaipur",
+      "state": "Rajasthan",
+      "aliases": ["lake pichola", "city palace", "city of lakes", "mewar"],
+      "tagline": "Shimmering white marble palaces & tranquil twilight lakes",
+      "description": "Udaipur — the City of Lakes — enchants visitors with floating marble palaces, Aravalli mountain vistas, rooftop candlelight cafés, and timeless Mewar elegance.",
+      "image": "https://images.unsplash.com/photo-1589901164570-f9de6556e1c1?auto=format&fit=crop&w=1000&q=80",
+      "best_time": "October to March",
+      "ideal_days": 3,
+      "rating": 4.9,
+      "starting_price": 11200,
+      "categories": ["Historical", "Relaxation", "Nature", "Shopping"],
+      "avg_daily_cost_per_person": 1650,
+      "transport_estimates": {
+        "Flight": 4900,
+        "Train": 1350,
+        "Bus": 950,
+        "Car": 2100
+      },
+      "best_places": [
+        "City Palace Museum Complex",
+        "Lake Pichola Sunset Boat Cruise",
+        "Saheliyon-ki-Bari Gardens",
+        "Sajjangarh Monsoon Palace",
+        "Ambrai Ghat Twilight View"
+      ],
+      "attractions": [
+        {
+          "name": "City Palace Royal Complex",
+          "category": "Historical",
+          "description": "Sprawling lakefront sandstone and marble palace with sparkling courtyards and galleries.",
+          "entry_fee": 350,
+          "duration": "3 hrs",
+          "time_slot": "morning",
+          "area": "Old City"
+        },
+        {
+          "name": "Jagdish Temple & Heritage Lanes",
+          "category": "Spiritual",
+          "description": "Ornate Indo-Aryan carved marble temple rising above colorful art lanes.",
+          "entry_fee": 0,
+          "duration": "1.5 hrs",
+          "time_slot": "morning",
+          "area": "Jagdish Chowk"
+        },
+        {
+          "name": "Saheliyon-ki-Bari Lotus Gardens",
+          "category": "Nature",
+          "description": "Graceful royal garden adorned with marble fountains, kiosks, and shady pavilions.",
+          "entry_fee": 50,
+          "duration": "1.5 hrs",
+          "time_slot": "afternoon",
+          "area": "Panchwati"
+        },
+        {
+          "name": "Fateh Sagar Lake Promenade & Cycling",
+          "category": "Adventure",
+          "description": "Breezy scenic lakeside loop framed by rolling Aravalli hills and cafés.",
+          "entry_fee": 150,
+          "duration": "2 hrs",
+          "time_slot": "afternoon",
+          "area": "Fateh Sagar"
+        },
+        {
+          "name": "Lake Pichola Sunset Boat Ride",
+          "category": "Relaxation",
+          "description": "Glide past glowing white Taj Lake Palace and Jag Mandir island as dusk settles.",
+          "entry_fee": 500,
+          "duration": "1.5 hrs",
+          "time_slot": "evening",
+          "area": "Lake Pichola"
+        },
+        {
+          "name": "Hathi Pol Art & Craft Bazaar",
+          "category": "Shopping",
+          "description": "Browse miniature paintings, leather journals, silver trinkets, and tie-dye scarves.",
+          "entry_fee": 0,
+          "duration": "2 hrs",
+          "time_slot": "evening",
+          "area": "Hathi Pol"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Lotus Lakeview Haveli",
+          "tier": "Budget",
+          "price_per_night": 1700,
+          "rating": 4.5,
+          "area": "Lal Ghat",
+          "amenities": ["Lake Rooftop", "Free Wi-Fi", "Breakfast", "AC Rooms"],
+          "description": "Intimate haveli overlooking shimmering Lake Pichola with cozy dining terraces."
+        },
+        {
+          "name": "Indigo Reflections Boutique Hotel",
+          "tier": "Mid-Range",
+          "price_per_night": 4200,
+          "rating": 4.8,
+          "area": "Hanuman Ghat",
+          "amenities": ["Rooftop Pool", "Breakfast", "Lake View", "Wi-Fi"],
+          "description": "Elegant whitewashed retreat featuring carved jharokhas and peaceful sunset lounges."
+        },
+        {
+          "name": "Mewar Crown Palace Retreat",
+          "tier": "Luxury",
+          "price_per_night": 9800,
+          "rating": 4.9,
+          "area": "Pichola West Bank",
+          "amenities": ["Infinity Pool", "Royal Spa", "Candlelight Dining", "Boat Arrival"],
+          "description": "Unforgettable palatial experience framed by tranquil waters and hill silhouettes."
+        }
+      ],
+      "local_food": [
+        {
+          "name": "Mewari Royal Thali",
+          "type": "Vegetarian",
+          "description": "Lavish platter of dal baati, gatte ki sabzi, ker sangri, breads, and saffron dessert.",
+          "price_range": "₹320 – ₹550",
+          "where_to_try": "Ambrai or Traditional Courtyard Restaurants"
+        },
+        {
+          "name": "Mirchi Vada & Dabeli",
+          "type": "Street Food",
+          "description": "Crispy spiced chili fritters and tangy street snacks enjoyed near the lake.",
+          "price_range": "₹40 – ₹100",
+          "where_to_try": "Fateh Sagar Paal"
+        },
+        {
+          "name": "Mawa Kachori",
+          "type": "Dessert",
+          "description": "Rich stuffed sweet pastry dipped lightly in rose-cardamom sugar syrup.",
+          "price_range": "₹60 – ₹120",
+          "where_to_try": "Jagdish Chowk Sweet Shops"
+        },
+        {
+          "name": "Kesar Kulhad Coffee",
+          "type": "Beverage",
+          "description": "Frothy cold or hot coffee served along breezy twilight lakefront steps.",
+          "price_range": "₹80 – ₹160",
+          "where_to_try": "Fateh Sagar Promenade"
+        }
+      ],
+      "packing_tips": [
+        "Flowy light clothing and smart-casual outfits for rooftop dinners.",
+        "Light cardigan for breezy lakeside evenings from November to February.",
+        "Comfortable shoes for exploring the expansive City Palace.",
+        "Camera or extra storage for golden-hour lake reflections."
+      ]
+    },
+    {
+      "id": "ladakh",
+      "name": "Ladakh",
+      "state": "Ladakh",
+      "aliases": ["leh", "pangong", "nubra", "khardung la", "zanskar", "pangong tso"],
+      "tagline": "Cobalt high-altitude lakes, mountain passes & starry skies",
+      "description": "A breathtaking bucket-list expedition across dramatic Himalayan passes, ancient cliffside monasteries, shimmering Pangong Tso, and crystal-clear starlit nights.",
+      "image": "https://images.unsplash.com/photo-1685555845405-1503f76a5462?auto=format&fit=crop&w=1000&q=80",
+      "best_time": "May to September",
+      "ideal_days": 5,
+      "rating": 4.9,
+      "starting_price": 19500,
+      "categories": ["Adventure", "Nature", "Spiritual", "Relaxation"],
+      "avg_daily_cost_per_person": 2200,
+      "transport_estimates": {
+        "Flight": 7900,
+        "Train": 2600,
+        "Bus": 2100,
+        "Car": 4200
+      },
+      "best_places": [
+        "Pangong Tso Cobalt Lake",
+        "Nubra Valley Sand Dunes",
+        "Khardung La High Pass",
+        "Thiksey Cliffside Monastery",
+        "Shanti Stupa Sunset Overlook"
+      ],
+      "attractions": [
+        {
+          "name": "Shanti Stupa & Leh Palace Walk",
+          "category": "Spiritual",
+          "description": "Gentle acclimatization walk offering sweeping views of snow peaks and Leh town.",
+          "entry_fee": 30,
+          "duration": "2.5 hrs",
+          "time_slot": "morning",
+          "area": "Leh"
+        },
+        {
+          "name": "Thiksey & Hemis Monasteries",
+          "category": "Historical",
+          "description": "Majestic tiered Buddhist monasteries filled with serene prayer halls and murals.",
+          "entry_fee": 100,
+          "duration": "3 hrs",
+          "time_slot": "morning",
+          "area": "Indus Valley"
+        },
+        {
+          "name": "Khardung La Pass Scenic Drive",
+          "category": "Adventure",
+          "description": "Cross one of the world's highest motorable mountain roads framed by glaciers.",
+          "entry_fee": 600,
+          "duration": "3.5 hrs",
+          "time_slot": "morning",
+          "area": "Khardung La"
+        },
+        {
+          "name": "Pangong Tso Lake Shoreline",
+          "category": "Nature",
+          "description": "Watch the crystal high-altitude lake shift from deep cobalt to soft lavender hues.",
+          "entry_fee": 500,
+          "duration": "4 hrs",
+          "time_slot": "afternoon",
+          "area": "Pangong"
+        },
+        {
+          "name": "Nubra Valley Hunder Sand Dunes",
+          "category": "Adventure",
+          "description": "Explore silver desert dunes set dramatically beneath towering snow-capped peaks.",
+          "entry_fee": 400,
+          "duration": "3 hrs",
+          "time_slot": "afternoon",
+          "area": "Nubra Valley"
+        },
+        {
+          "name": "Leh Main Bazaar & Tibetan Souvenirs",
+          "category": "Shopping",
+          "description": "Pick up pashmina wraps, prayer flags, apricot oil, and handcrafted silver rings.",
+          "entry_fee": 0,
+          "duration": "2 hrs",
+          "time_slot": "evening",
+          "area": "Leh Market"
+        },
+        {
+          "name": "Stargazing & Bonfire Evening",
+          "category": "Relaxation",
+          "description": "Unmatched zero-pollution night skies sparkling with the Milky Way overhead.",
+          "entry_fee": 0,
+          "duration": "2 hrs",
+          "time_slot": "evening",
+          "area": "Pangong / Nubra"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Zanskar Homestay & Garden",
+          "tier": "Budget",
+          "price_per_night": 1950,
+          "rating": 4.5,
+          "area": "Changspa, Leh",
+          "amenities": ["Home Breakfast", "Wi-Fi", "Heated Blankets", "Mountain View"],
+          "description": "Heartwarming Ladakhi family home with sunlit apricot garden and cozy rooms."
+        },
+        {
+          "name": "Indus Horizon Boutique Camp",
+          "tier": "Mid-Range",
+          "price_per_night": 4800,
+          "rating": 4.8,
+          "area": "Leh / Nubra",
+          "amenities": ["Breakfast & Dinner", "Oxygen Support", "Panoramic Deck", "Bonfire"],
+          "description": "Comfortable high-altitude stay combining modern warmth with scenic serenity."
+        },
+        {
+          "name": "Ladakh Sky Luxury Pavilion",
+          "tier": "Luxury",
+          "price_per_night": 10800,
+          "rating": 4.9,
+          "area": "Shey Valley",
+          "amenities": ["Luxury Cottages", "Private Oxygen", "Organic Dining", "Spa"],
+          "description": "Minimalist glass-and-stone mountain lodge designed for breathtaking solitude."
+        }
+      ],
+      "local_food": [
+        {
+          "name": "Ladakhi Thukpa & Tingmo",
+          "type": "Vegetarian",
+          "description": "Hot ginger-garlic noodle broth paired with pillowy steamed Tibetan bread.",
+          "price_range": "₹160 – ₹280",
+          "where_to_try": "Tibetan Kitchen, Leh"
+        },
+        {
+          "name": "Skyu Traditional Root Stew",
+          "type": "Vegetarian",
+          "description": "Slow-simmered wheat pasta dumplings cooked in comforting Himalayan broth.",
+          "price_range": "₹180 – ₹300",
+          "where_to_try": "Changspa Village Cafés"
+        },
+        {
+          "name": "Fresh Sea Buckthorn Juice",
+          "type": "Beverage",
+          "description": "Tangy golden vitamin-rich superberry drink grown across high-altitude valleys.",
+          "price_range": "₹90 – ₹150",
+          "where_to_try": "Leh Main Bazaar Cafés"
+        },
+        {
+          "name": "Apricot Jam Tart & Butter Tea",
+          "type": "Dessert",
+          "description": "Crisp local bakery pastry made from sun-dried Ladakh apricots.",
+          "price_range": "₹120 – ₹220",
+          "where_to_try": "Leh German Bakery"
+        }
+      ],
+      "packing_tips": [
+        "Plan a relaxed Day 1 in Leh to acclimatize comfortably to high altitude.",
+        "Pack thermal layers, windproof down jacket, beanie, and warm gloves.",
+        "Carry high-SPF sunscreen, UV sunglasses, lip balm, and hydration salts.",
+        "Carry valid government ID for Inner Line Permits."
+      ]
+    },
+    {
+      "id": "rishikesh",
+      "name": "Rishikesh",
+      "state": "Uttarakhand",
+      "aliases": ["haridwar", "triveni ghat", "laxman jhula", "ram jhula", "shivpuri", "ganga"],
+      "tagline": "Emerald river rafting, yoga retreats & peaceful foothills",
+      "description": "Set where the crisp emerald Ganges leaves the Himalayas, Rishikesh blends heart-racing white-water rafting with tranquil riverside yoga, boutique cafés, and glowing evening aarti.",
+      "image": "https://images.unsplash.com/photo-1655921779861-9d075a1a38dd?auto=format&fit=crop&w=1000&q=80",
+      "best_time": "September to April",
+      "ideal_days": 3,
+      "rating": 4.8,
+      "starting_price": 8900,
+      "categories": ["Adventure", "Spiritual", "Nature", "Relaxation"],
+      "avg_daily_cost_per_person": 1400,
+      "transport_estimates": {
+        "Flight": 4700,
+        "Train": 1100,
+        "Bus": 850,
+        "Car": 1850
+      },
+      "best_places": [
+        "Shivpuri White-Water Rafting",
+        "Triveni Ghat Evening Ganga Aarti",
+        "Ram Jhula & Janki Setu Bridges",
+        "Neer Garh Forest Waterfall",
+        "Beatles Ashram Art Walk"
+      ],
+      "attractions": [
+        {
+          "name": "White-Water River Rafting (Shivpuri)",
+          "category": "Adventure",
+          "description": "Thrilling 16 km guided rafting run across bouncy emerald rapids and calm pools.",
+          "entry_fee": 950,
+          "duration": "3.5 hrs",
+          "time_slot": "morning",
+          "area": "Shivpuri"
+        },
+        {
+          "name": "Morning Riverside Yoga & Meditation",
+          "category": "Spiritual",
+          "description": "Re-energize with gentle breathwork and sunrise stretches facing the Himalayan hills.",
+          "entry_fee": 350,
+          "duration": "1.5 hrs",
+          "time_slot": "morning",
+          "area": "Tapovan"
+        },
+        {
+          "name": "Neer Garh Waterfall Hike",
+          "category": "Nature",
+          "description": "Refresh inside turquoise terraced waterfall pools along a breezy shaded forest trail.",
+          "entry_fee": 50,
+          "duration": "2.5 hrs",
+          "time_slot": "afternoon",
+          "area": "Tapovan Ridge"
+        },
+        {
+          "name": "Beatles Ashram (Chaurasi Kutia) Art Walk",
+          "category": "Historical",
+          "description": "Wander tranquil jungle meditation domes adorned with inspiring colorful murals.",
+          "entry_fee": 150,
+          "duration": "2 hrs",
+          "time_slot": "afternoon",
+          "area": "Swarg Ashram"
+        },
+        {
+          "name": "Triveni Ghat Sunset Ganga Aarti",
+          "category": "Spiritual",
+          "description": "Heartfelt evening lamp ritual and chants reflecting across the flowing river.",
+          "entry_fee": 0,
+          "duration": "1.5 hrs",
+          "time_slot": "evening",
+          "area": "Triveni Ghat"
+        },
+        {
+          "name": "Ram Jhula & Tapovan Café Market",
+          "category": "Shopping",
+          "description": "Explore bohemian jewellery, linen yoga wear, books, and airy river-view cafés.",
+          "entry_fee": 0,
+          "duration": "2 hrs",
+          "time_slot": "evening",
+          "area": "Ram Jhula"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Ganga Breeze Stay & Café",
+          "tier": "Budget",
+          "price_per_night": 1400,
+          "rating": 4.4,
+          "area": "Tapovan",
+          "amenities": ["Free Wi-Fi", "Yoga Deck", "Café", "AC Rooms"],
+          "description": "Fresh modern rooms loved by solo travellers, students, and weekend explorers."
+        },
+        {
+          "name": "Riverstone Retreat & Spa",
+          "tier": "Mid-Range",
+          "price_per_night": 3700,
+          "rating": 4.8,
+          "area": "Swarg Ashram",
+          "amenities": ["River View", "Breakfast", "Wi-Fi", "Wellness Classes"],
+          "description": "Tranquil boutique stay overlooking crystal green waters and forested hills."
+        },
+        {
+          "name": "Himalayan Mist Sanctuary",
+          "tier": "Luxury",
+          "price_per_night": 8500,
+          "rating": 4.9,
+          "area": "Shivpuri",
+          "amenities": ["Private Beach", "Infinity Pool", "Ayurveda Spa", "Organic Dining"],
+          "description": "Upscale wellness escape combining private rafting access with serene mountain views."
+        }
+      ],
+      "local_food": [
+        {
+          "name": "Garhwali Wholesome Thali",
+          "type": "Vegetarian",
+          "description": "Nutritious Himalayan mountain meal with black-soybean dal, greens, and mandua roti.",
+          "price_range": "₹220 – ₹360",
+          "where_to_try": "Chotiwala & Swarg Ashram eateries"
+        },
+        {
+          "name": "Wood-Fired Café Pizzas & Smoothie Bowls",
+          "type": "Café",
+          "description": "Fresh vegetarian fusion plates served on sunny terraces overlooking the Ganges.",
+          "price_range": "₹280 – ₹480",
+          "where_to_try": "Little Buddha & Beatles Café"
+        },
+        {
+          "name": "Warm Aloo Puri & Masala Chai",
+          "type": "Street Food",
+          "description": "Comforting post-rafting snack served fresh along lively ghat lanes.",
+          "price_range": "₹60 – ₹120",
+          "where_to_try": "Triveni Ghat Bazaar"
+        },
+        {
+          "name": "Tulsi Ginger Honey Lemon Tea",
+          "type": "Beverage",
+          "description": "Soothing herbal infusion brewed fresh for sunrise yoga mornings.",
+          "price_range": "₹50 – ₹110",
+          "where_to_try": "Tapovan Riverside Cafés"
+        }
+      ],
+      "packing_tips": [
+        "Quick-dry clothing and strapped sandals for river rafting.",
+        "Comfortable yoga/activewear for hikes and sunrise sessions.",
+        "Light sweatshirt or fleece for cool riverside evenings.",
+        "Waterproof phone pouch for waterfall and rafting photos."
+      ]
+    }
+  ]
+}

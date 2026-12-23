@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Environment variables (NEVER commit API keys)
+.env
+backend/.env
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db

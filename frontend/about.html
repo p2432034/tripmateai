@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About – TripMate AI</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">About TripMate AI</span>
+        <h1>Intelligent <span class="gradient-text">Multi-Agent</span> Travel Planning</h1>
+        <p>
+          Learn how TripMate AI combines beginner-friendly design, Python Flask APIs,
+          and five collaborative AI agents to turn travel ideas into practical, budget-aware journeys.
+        </p>
+      </div>
+    </section>
+
+    <!-- Purpose & Features -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="cards-grid-2 reveal">
+          <div class="card">
+            <span class="eyebrow">Project Objective</span>
+            <h2 style="font-size:1.45rem;margin-bottom:10px;">Why TripMate AI Exists</h2>
+            <p style="color:var(--text-secondary);margin-bottom:14px;">
+              Planning a trip usually means juggling spreadsheets, hotel sites, maps, and
+              scattered blog posts. TripMate AI simplifies the entire process into one clean,
+              beginner-friendly platform built around your destination, budget in Indian Rupees (₹),
+              travel dates, interests, and group size.
+            </p>
+            <p style="color:var(--text-muted);font-size:0.92rem;">
+              Out of the box, TripMate AI runs completely using rich curated sample data—so you can
+              test every page and API instantly without needing paid keys. When ready, adding a
+              <code>GEMINI_API_KEY</code> to <code>backend/.env</code> unlocks live AI enhancements.
+            </p>
+          </div>
+
+          <div class="card">
+            <span class="eyebrow">Live System Status</span>
+            <h2 style="font-size:1.45rem;margin-bottom:10px;">Backend & Tech Stack</h2>
+            <div id="about-health" style="margin-bottom:16px;"></div>
+            <div class="tag-row">
+              <span class="tag">HTML5</span>
+              <span class="tag">Modern CSS3</span>
+              <span class="tag">Vanilla JavaScript</span>
+              <span class="tag purple">Python Flask</span>
+              <span class="tag purple">JSON REST API</span>
+              <span class="tag">Gemini API Ready</span>
+            </div>
+            <ul style="margin-top:12px;padding-left:18px;color:var(--text-secondary);font-size:0.91rem;display:grid;gap:6px;">
+              <li>Separate <code>frontend/</code> and <code>backend/</code> folders for clean learning.</li>
+              <li>Zero API keys exposed in browser JavaScript code.</li>
+              <li>Responsive layout tested for laptops, tablets, and mobile phones.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture Diagram -->
+    <section class="section band-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">System Design</span>
+          <h2 class="section-title">Multi-Agent Architecture</h2>
+          <p class="section-subtitle">
+            Each responsibility lives in its own Python module under <code>backend/agents/</code>,
+            making the codebase easy to read, test, and extend with real LLM calls.
+          </p>
+        </div>
+
+        <div class="arch-flow reveal">
+          <div class="arch-node">
+            User Trip Preferences
+            <small>Origin · Destination · Dates · Travellers · Budget (₹) · Mode · Interests</small>
+          </div>
+          <div class="arch-arrow">↓</div>
+          <div class="arch-node primary">
+            Flask API (POST /api/plan) → Recommendation Agent
+            <small>backend/app.py · backend/agents/recommendation_agent.py</small>
+          </div>
+          <div class="arch-arrow">↓ orchestrates</div>
+          <div class="arch-agents-row">
+            <div class="arch-node" style="min-width:0;">
+              Destination Agent
+              <small>Matches city & attractions</small>
+            </div>
+            <div class="arch-node" style="min-width:0;">
+              Hotel Agent
+              <small>Picks stays & room counts</small>
+            </div>
+            <div class="arch-node" style="min-width:0;">
+              Itinerary Agent
+              <small>Morning / Afternoon / Evening</small>
+            </div>
+            <div class="arch-node" style="min-width:0;">
+              Budget Agent
+              <small>Calculates ₹ INR breakdown</small>
+            </div>
+          </div>
+          <div class="arch-arrow">↓ merges + optional Gemini API enhancement</div>
+          <div class="arch-node">
+            Unified Personalized Travel Plan (JSON)
+            <small>Rendered cleanly across Recommendations, Itinerary & Budget pages</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Five Agents Details (loaded dynamically from /api/agents) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Agent Modules</span>
+          <h2 class="section-title">Meet the Five Specialized Agents</h2>
+        </div>
+        <div class="cards-grid-3" id="about-agents-grid"></div>
+      </div>
+    </section>
+
+    <!-- Future Gemini API Integration -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="card reveal">
+          <span class="eyebrow">Future AI Upgrade</span>
+          <h2 style="font-size:1.4rem;margin-bottom:8px;">Enabling Gemini API Safely (Later)</h2>
+          <p style="color:var(--text-secondary);font-size:0.94rem;margin-bottom:14px;">
+            Your API key stays strictly on the Flask backend inside <code>backend/.env</code> — never in frontend files.
+          </p>
+          <pre class="code-box"># 1. Install the optional Google GenAI SDK inside your virtual environment
+pip install google-genai
+
+# 2. Copy backend/.env.example to backend/.env and add your key
+GEMINI_API_KEY=your_gemini_api_key_here
+GEMINI_MODEL=gemini-2.5-flash
+
+# 3. Restart the Flask server
+python backend/app.py</pre>
+          <div style="margin-top:20px;">
+            <a href="planner.html" class="btn btn-primary">Try the Trip Planner</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      TripMate.renderChrome("about");
+
+      const healthEl = document.getElementById("about-health");
+      try {
+        const health = await TripMateAPI.checkHealth();
+        healthEl.innerHTML = `
+          <div class="alert success">
+            <span>✓</span>
+            <div>
+              <strong>Backend Online</strong> (${TripMate.escapeHTML(health.destinations_count)} destinations loaded) ·
+              AI Mode: <strong>${health.gemini_configured ? "Live Gemini API" : "Curated Sample Data"}</strong>
+            </div>
+          </div>
+        `;
+      } catch {
+        healthEl.innerHTML = `
+          <div class="alert warning">
+            <span>!</span>
+            <div>Flask backend not reachable right now. Start it with <code>python backend/app.py</code>.</div>
+          </div>
+        `;
+      }
+
+      const grid = document.getElementById("about-agents-grid");
+      const fallbackAgents = [
+        { name: "Destination Agent", role: "Finds suitable destinations based on user preferences", module: "backend/agents/destination_agent.py", description: "Matches destination queries and preference tags to top attractions." },
+        { name: "Itinerary Agent", role: "Creates day-wise travel schedules", module: "backend/agents/itinerary_agent.py", description: "Generates morning, afternoon, and evening activities with estimated costs." },
+        { name: "Budget Agent", role: "Estimates and manages travel expenses", module: "backend/agents/budget_agent.py", description: "Breaks down transportation, stay, food, sightseeing, and other expenses in INR." },
+        { name: "Hotel Agent", role: "Recommends suitable accommodation", module: "backend/agents/hotel_agent.py", description: "Selects Budget, Mid-Range, and Luxury stays matched to group size and budget." },
+        { name: "Recommendation Agent", role: "Combines all agent results into a personalized travel plan", module: "backend/agents/recommendation_agent.py", description: "Orchestrates all specialist agents and merges their JSON outputs." },
+      ];
+
+      let agents = fallbackAgents;
+      try {
+        const data = await TripMateAPI.getAgents();
+        if (data.agents && data.agents.length) agents = data.agents;
+      } catch { /* use fallback */ }
+
+      grid.innerHTML = agents
+        .map(
+          (a, i) => `
+          <div class="agent-card">
+            <div class="agent-icon" style="font-weight:800;font-size:1.1rem;">0${i + 1}</div>
+            <h3>${TripMate.escapeHTML(a.name)}</h3>
+            <p style="color:var(--blue-700);font-weight:600;font-size:0.84rem;margin-bottom:8px;">${TripMate.escapeHTML(a.role)}</p>
+            <p>${TripMate.escapeHTML(a.description)}</p>
+            <span class="agent-module">${TripMate.escapeHTML(a.module)}</span>
+          </div>
+        `
+        )
+        .join("");
+    });
+  </script>
+</body>
+</html>

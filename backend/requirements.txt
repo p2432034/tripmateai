@@ -1,0 +1,7 @@
+# TripMate AI – Backend Dependencies
+flask>=3.0.0
+flask-cors>=4.0.0
+python-dotenv>=1.0.0
+
+# Optional: Uncomment when you are ready to enable live Gemini AI integration
+# google-genai>=1.0.0

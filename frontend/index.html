@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TripMate AI – Your Journey, Your Way</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          <span>Powered by 5 Collaborative AI Travel Agents</span>
+        </div>
+        <h1>Your Journey, Your Way</h1>
+        <p class="hero-subtitle">Plan smarter. Travel better. Explore more.</p>
+        <p class="hero-desc">
+          TripMate AI builds personalized itineraries, realistic INR budgets, hotel matches,
+          and local food guides tailored to your dates, group size, and travel style.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="planner.html" class="btn btn-primary btn-lg">
+            Plan My Trip
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#popular-destinations" class="btn btn-ghost btn-lg">Explore Destinations</a>
+        </div>
+
+        <!-- Destination Search Bar -->
+        <form class="hero-search-card" id="hero-search-form">
+          <div class="search-field">
+            <label for="hero-destination">Destination</label>
+            <input id="hero-destination" type="text" placeholder="Try Goa, Jaipur, Manali, Ladakh..." list="hero-dest-list" />
+            <datalist id="hero-dest-list">
+              <option value="Goa"></option>
+              <option value="Jaipur"></option>
+              <option value="Manali"></option>
+              <option value="Kerala Backwaters"></option>
+              <option value="Varanasi"></option>
+              <option value="Udaipur"></option>
+              <option value="Ladakh"></option>
+              <option value="Rishikesh"></option>
+            </datalist>
+          </div>
+          <div class="search-field">
+            <label for="hero-budget">Budget (₹ INR)</label>
+            <input id="hero-budget" type="number" min="1000" step="1000" value="30000" />
+          </div>
+          <div class="search-field">
+            <label for="hero-travellers">Travellers</label>
+            <select id="hero-travellers">
+              <option value="1">1 Traveller</option>
+              <option value="2" selected>2 Travellers</option>
+              <option value="3">3 Travellers</option>
+              <option value="4">4 Travellers</option>
+              <option value="6">6 Travellers</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary" style="padding:14px 26px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            Search & Plan
+          </button>
+        </form>
+
+        <div class="quick-chips">
+          <span>Trending:</span>
+          <button type="button" class="quick-chip" data-dest="Goa">Goa</button>
+          <button type="button" class="quick-chip" data-dest="Manali">Manali</button>
+          <button type="button" class="quick-chip" data-dest="Jaipur">Jaipur</button>
+          <button type="button" class="quick-chip" data-dest="Kerala Backwaters">Kerala</button>
+          <button type="button" class="quick-chip" data-dest="Ladakh">Ladakh</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights Strip -->
+    <div class="container">
+      <div class="stats-strip reveal">
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+          </div>
+          <div>
+            <div class="stat-value">5 AI Agents</div>
+            <div class="stat-label">Specialized planning modules</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="stat-value">8+ Destinations</div>
+            <div class="stat-label">Plus custom city fallback</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <div>
+            <div class="stat-value">INR (₹) Budgets</div>
+            <div class="stat-label">Smart cost breakdowns</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <div>
+            <div class="stat-value">Day-Wise Plans</div>
+            <div class="stat-label">Morning, afternoon & evening</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Popular Destinations -->
+    <section class="section" id="popular-destinations">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Curated Escapes</span>
+          <h2 class="section-title">Popular Destinations Across India</h2>
+          <p class="section-subtitle">
+            Pick a destination to pre-fill the AI Trip Planner with curated attractions,
+            hotels, local food picks, and realistic INR estimates.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="category-filters">
+          <button class="filter-pill active" data-cat="All">All</button>
+          <button class="filter-pill" data-cat="Adventure">Adventure</button>
+          <button class="filter-pill" data-cat="Nature">Nature</button>
+          <button class="filter-pill" data-cat="Historical">Historical</button>
+          <button class="filter-pill" data-cat="Spiritual">Spiritual</button>
+          <button class="filter-pill" data-cat="Shopping">Shopping</button>
+          <button class="filter-pill" data-cat="Relaxation">Relaxation</button>
+        </div>
+
+        <div id="destinations-status" style="margin-bottom:16px;"></div>
+        <div class="cards-grid" id="destinations-grid">
+          <div class="card" style="grid-column:1/-1;text-align:center;color:var(--text-muted);">
+            Loading popular destinations from TripMate AI backend...
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multi-Agent Preview -->
+    <section class="section band-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Intelligent Architecture</span>
+          <h2 class="section-title">How Our Five AI Agents Work Together</h2>
+          <p class="section-subtitle">
+            Every time you click Plan My Trip, five specialized Python agents collaborate
+            behind the scenes to craft one complete, personalized travel plan.
+          </p>
+        </div>
+
+        <div class="cards-grid-3 reveal">
+          <div class="agent-card">
+            <div class="agent-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+            </div>
+            <h3>Destination Agent</h3>
+            <p>Matches your search query and interest tags to ideal destinations, top sights, and local highlights.</p>
+          </div>
+          <div class="agent-card">
+            <div class="agent-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg>
+            </div>
+            <h3>Itinerary Agent</h3>
+            <p>Organizes your dates into relaxing day-by-day Morning, Afternoon, and Evening schedules with timings.</p>
+          </div>
+          <div class="agent-card">
+            <div class="agent-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+            </div>
+            <h3>Budget Agent</h3>
+            <p>Estimates Transport, Stay, Food, Sightseeing & Other costs in ₹ INR and flags saving opportunities.</p>
+          </div>
+          <div class="agent-card">
+            <div class="agent-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/><path d="M9 9h1M9 13h1M9 17h1"/></svg>
+            </div>
+            <h3>Hotel Agent</h3>
+            <p>Compares Budget, Mid-Range, and Luxury stays to pick the best fit for your rooms, nights, and budget.</p>
+          </div>
+          <div class="agent-card">
+            <div class="agent-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 7.4H22l-6 4.4 2.3 7.2L12 16.6 5.7 21l2.3-7.2-6-4.4h7.6z"/></svg>
+            </div>
+            <h3>Recommendation Agent</h3>
+            <p>Orchestrates all four agents, merges results into JSON, and connects seamlessly to Gemini API later.</p>
+          </div>
+          <div class="agent-card" style="background:var(--gradient-brand);color:#fff;border:none;display:flex;flex-direction:column;justify-content:center;">
+            <h3 style="color:#fff;font-size:1.25rem;margin-bottom:8px;">Ready to build your trip?</h3>
+            <p style="color:rgba(255,255,255,0.9);margin-bottom:18px;">
+              Customize dates, travellers, INR budget, and interests in under a minute.
+            </p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <a href="planner.html" class="btn" style="background:#fff;color:var(--blue-700);">Start Planning</a>
+              <a href="about.html" class="btn btn-ghost">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

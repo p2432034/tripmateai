@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day-Wise Itinerary – TripMate AI</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Itinerary Agent Schedule</span>
+        <h1>Your Day-Wise <span class="gradient-text">Travel Itinerary</span></h1>
+        <p>
+          Balanced morning, afternoon, and evening activities with places to visit,
+          suggested timings, local meal ideas, and estimated daily expenses in INR.
+        </p>
+      </div>
+    </section>
+
+    <div class="container">
+      <div id="trip-summary-bar"></div>
+    </div>
+
+    <section class="section-sm">
+      <div class="container" id="itinerary-root">
+        <!-- Populated by itinerary.js -->
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/itinerary.js"></script>
+</body>
+</html>
